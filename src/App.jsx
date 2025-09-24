@@ -157,7 +157,7 @@ function App() {
           <div className="container">
             <div className="section-title">
               <h2>Our Credentialed Staff Members</h2>
-              <p>Look for these friendly faces when purchasing your wristband</p>
+              <p>Look for our friendly staff members when purchasing your wristband</p>
             </div>
             <div className="staff-grid">
               <div className="staff-member">
@@ -233,7 +233,7 @@ function App() {
             <div>
               <div className="footer-logo">NC State Fair 2025</div>
               <div className="footer-address">4285 Trinity Road, Raleigh, NC 27607, United States&nbsp;</div>
-              <div>Contact us:</div>
+              <div>Contact us: +1 (919) 627-0738</div>
               <p><br /></p>
             </div>
             <div className="footer-links">
